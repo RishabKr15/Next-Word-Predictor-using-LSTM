@@ -1,4 +1,4 @@
-# 🔤 Next Word Predictor using LSTM
+#  Next Word Predictor using LSTM
 
 A deep learning project that predicts the **next most probable word** in a user-provided text sequence using an LSTM-based language model.
 
